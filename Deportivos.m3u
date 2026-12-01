@@ -57,3 +57,7 @@ https://www.youtube.com/channel/UCN99QszVYYIYAWCQMmU1P8g/live
 https://www.youtube.com/channel/UCqfo8pb53rSg1h0JOle7gcg/live
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/cazaflixoficial/picture?width=200&height=200" group-title="Deportivos",Cazaflix
 https://player.viloud.tv/embed/channel/292a2a75da8d1d6335cd7b6e600b04e8?autoplay=1&volume=1&controls=1&title=0&share=0
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/horsetvES/picture?width=200&height=200" group-title="Deportivos",Horse TV
+https://squirrel.cdn.plenitas.pro/hprse-es/hls/master.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/nauticalchannelesp/picture?width=200&height=200" group-title="Deportivos",Nautical Channel
+https://squirrel.cdn.plenitas.pro/nautical-es/hls/master.m3u8
