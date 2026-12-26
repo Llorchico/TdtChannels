@@ -31,7 +31,7 @@ https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
 https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1634293543987453954/mb1Rzmso_200x200.jpg" group-title="Cataluña",24h Catalunya
 https://ztnr.rtve.es/ztnr/4952053.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg" group-title="Cataluña",Ràdio 4
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg" group-title="Cataluña",Ràdio 4 RNE
 https://ztnr.rtve.es/ztnr/6982935.m3u8
 #EXTINF:-1 tvg-logo="https://www.bondiatv.org/img/icon/apple-touch-icon.png" group-title="Cataluña",Bon Dia TV
 https://directes-tv-cat.3catdirectes.cat/live-content/bondia-hls/master.m3u8
@@ -96,8 +96,8 @@ https://5d776b1861da1.streamlock.net/piera/smil:piera.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/etv.llobregat/picture?width=200&height=200" group-title="Cataluña",etv
 https://liveingesta318.cdnmedia.tv/tvetvlive/smil:rtmp01.smil/playlist.m3u8?DVR
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/tvsantcugat/picture?width=200&height=200" group-title="Cataluña",TV Sant Cugat
-https://www.youtube.com/channel/UCoFs7RGrmWQkqU5KNNGvCjA/live
+https://www.youtube.com/channel/UCy6W49Dgdrut6lY5WKvS1fw/live
 #EXTINF:-1 tvg-logo="https://yt3.ggpht.com/ovQWWhA18AZmmjp34yMreDiMViVWDNDV4goBCru2tkA0_MClFvT-j63WIKKooNwotM9ZAlri=s200" group-title="Cataluña",22TV Televisió de Solsona
 https://player.twitch.tv/?channel=22tv_celsona&parent=play.tdtchannels.com
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/governcat/picture?width=200&height=200" group-title="Cataluña",Govern de la Generalitat de Catalunya
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/gencat/picture?width=200&height=200" group-title="Cataluña",Govern de la Generalitat de Catalunya
 https://www.youtube.com/channel/UCLaqEt7ZJeqFCI2WB6XLz8w/live

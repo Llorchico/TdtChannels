@@ -60,7 +60,7 @@ https://streamingtvi.gestec-video.com/hls/unesd.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/engueratelevision/picture?width=200&height=200" group-title="C. Valenciana",Enguera TV
 https://player.twitch.tv/?channel=engueratv&parent=play.tdtchannels.com
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/33Television/picture?width=200&height=200" group-title="C. Valenciana",33TV
-https://limited43.todostreaming.es/live/simbana-livestream.m3u8
+https://video.latinostv.es/hls/live/33tv.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/cortsval/picture?width=200&height=200" group-title="C. Valenciana",Corts Valencianes
 https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/generalitatvalenciana/picture?width=200&height=200" group-title="C. Valenciana",Generalitat Valenciana
