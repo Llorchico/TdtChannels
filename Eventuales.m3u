@@ -23,6 +23,8 @@ https://ztnr.rtve.es/ztnr/16862827.m3u8
 https://ztnr.rtve.es/ztnr/17232941.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Eventuales",RTVE Navidad (RTVE)
 https://ztnr.rtve.es/ztnr/16838746.m3u8
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="Eventuales",José Mota (RTVE)
+https://ztnr.rtve.es/ztnr/16464384.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVuikonJt455AwOA15xtXQs2-vxyDEcLzr-iR85njJOnfEIXtDrvFgnYY" group-title="Eventuales",El Sótano Club (Ten)
 https://www.youtube.com/channel/UCX_GBaJP8CtYdI8-lH2VrJA/live
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CongresodelosDiputados/picture?width=200&height=200" group-title="Eventuales",Canal Parlamento
